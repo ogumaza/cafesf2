@@ -16,6 +16,9 @@ cafesf2 [options] <archive.bfsar> [<archive.bfsar> ...]
   --only REGEX   convert matching sequence names (for example --only BGM)
   --loops N      repeat the main loop N times (default 1)
                  MIDI loop markers are included for players that support them
+  --fix-driver-bugs
+                 fix the known bugs of the game's sound driver (default:
+                 convert them as the game plays them)
   --seed N       initial game PRNG state (default 0x12345678)
   --var N=V      set variable N (0-15 player, 16-31 global) to V before each
                  sequence starts; repeat for more variables
@@ -681,6 +684,10 @@ Other checks and tools:
 The archive check requires an archive from a game, supplied separately. cafesf2 doesn't
 distribute game files. Normal conversion requires only the input: a `.bfsar` archive and any
 group files beside it, or the sound files of a JAudio game.
+
+## Credits
+
+The credits for the code that cafesf2 builds on are in the READMEs of its libraries.
 
 ## Licence
 
